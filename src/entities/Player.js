@@ -37,7 +37,7 @@ export class Player {
     // so it inherits all position / rotation automatically.
     this._modelRoot  = null;   // set when GLTF finishes loading
     this._mixer      = null;   // AnimationMixer — null if no animations
-    this._loadModel('/models/player.glb');
+    this._loadModel('public/models/player.glb');
 
     // ── LOADING INDICATOR ────────────────────────────────
     // While the model loads, show a simple visible placeholder
