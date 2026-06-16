@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Job Application — 3D Endless Runner</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+
+<body>
+
+  <!-- ── HUD (timer, speed, controls hint) ─────────── -->
+  <div id="hud">
+    <div id="timerDisplay">⏱ 30.0s</div>
+    <div id="speedDisplay">Speed: 8</div>
+    <div id="controls">← → or A D to dodge</div>
+  </div>
+
+  <!-- ── 3D-to-2D label layer ──────────────────────── -->
+  <!--
+    Obstacle HTML labels are injected here by LabelProjector.
+    pointer-events:none so clicks pass through to the canvas.
+  -->
+  <div id="labelContainer"></div>
+
+  <!-- ── START OVERLAY ─────────────────────────────── -->
+  <div id="startOverlay" class="overlay-screen">
+    <div class="overlay-panel">
+      <div class="overlay-icon">💼</div>
+      <h2>The Job Application</h2>
+      <p class="subtitle">AN ENDLESS RUNNER</p>
+      <p class="body-text">
+        Navigate the hiring process.<br/>
+        Dodge every interview stage to land the job.
+      </p>
+      <p class="footnote">Survive 30 seconds to receive an offer.</p>
+      <button class="btn-primary" id="startBtn">Start Application</button>
+    </div>
+  </div>
+
+  <!-- ── LOSE OVERLAY ──────────────────────────────── -->
+  <div id="loseOverlay" class="overlay-screen" style="display:none">
+    <div class="overlay-panel">
+      <div class="overlay-icon">✉️</div>
+      <h2 class="lose-title">Application Update</h2>
+      <p class="body-text">
+        We regret to inform you that we are unable to take your application
+        further at this stage. We wish you the best in your future endeavours.
+      </p>
+      <div class="badge" id="obstacleHitLabel"></div>
+      <button class="btn-primary" id="loseTryAgain">Try Again</button>
+    </div>
+  </div>
+
+  <!-- ── WIN OVERLAY ───────────────────────────────── -->
+  <div id="winOverlay" class="overlay-screen" style="display:none">
+    <div class="overlay-panel overlay-panel--win">
+      <div class="overlay-icon">🎉</div>
+      <h2 class="win-title">Offer Extended</h2>
+      <p class="body-text">
+        We are delighted to inform you that you have been selected for this
+        position. Welcome to the team.
+      </p>
+      <button class="btn-primary" id="winTryAgain">Play Again</button>
+    </div>
+  </div>
+
+  <!-- ── GAME ENTRY POINT ───────────────────────────── -->
+  <!--
+    Vite resolves this import, bundles all dependencies,
+    and replaces this tag with an optimised script in production.
+  -->
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
