@@ -3,7 +3,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   // Replace 'job-application-runner' with your exact repository name
-  base: 'https://github.com/adhamnaiji/HiringGame',
+  base: '/HiringGame',
   build: {
     outDir: 'dist',
     sourcemap: true,

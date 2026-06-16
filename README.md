@@ -20,7 +20,7 @@ Obstacle cubes come at you labeled with hiring stages:
 
 ## Live Demo
 
-https://www.linkedin.com/feed/update/urn:li:activity:7472648835119607808/
+https://adhamnaiji.github.io/HiringGame/
 
 ## Tech Stack
 
@@ -50,7 +50,7 @@ src/
 
 ```bash
 # Clone the repository
-git clone " "
+git clone "https://github.com/adhamnaiji/HiringGame.git"
 cd job-application-runner
 
 # Install dependencies
